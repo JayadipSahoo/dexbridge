@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DexBridge</string>
+    <string name="channel_connect_name">Mac connection prompts</string>
+    <string name="channel_connect_description">Asks to start DeX or Screen Mirror when your Mac is found on Wi-Fi</string>
+    <string name="channel_service_name">Background discovery</string>
+    <string name="channel_service_description">Keeps DexBridge watching for your Mac on local Wi-Fi</string>
+</resources>

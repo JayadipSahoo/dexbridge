@@ -1,0 +1,2 @@
+403fe50f6472f1cf83119155451fab3c48f1a5ea3ba937b62b1000cf2a9b50f7  DexBridge-macOS-arm64.zip
+8906a73952ef101303acc31aa129f6e970ffa71cefdc7fd9b8151a3bab1fe1f1  DexBridge-Android.apk

@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Stub adb for tests/lifecycle_test.sh. Logs every invocation to $DEXBRIDGE_FAKE_LOG.
+echo "adb $*" >> "${DEXBRIDGE_FAKE_LOG:-/dev/null}"
+
+args=("$@")
+if [[ "${args[0]:-}" == "-s" ]]; then
+  args=("${args[@]:2}")
+fi
+
+case "${args[0]:-}" in
+  version) printf 'Android Debug Bridge version 1.0.41\nVersion 99.0.0-fake\n' ;;
+  connect) echo "connected to ${args[1]}" ;;
+  disconnect) echo "disconnected ${args[1]:-everything}" ;;
+  get-state) echo "device" ;;
+  start-server) ;;
+  *) echo "fake adb: unsupported command ${args[*]}" >&2; exit 1 ;;
+esac

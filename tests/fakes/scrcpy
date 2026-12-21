@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Stub scrcpy v5.1 for tests/lifecycle_test.sh. Advertises the v5.1 flag set, logs the session argv
+# to $DEXBRIDGE_FAKE_LOG, then idles like a mirroring session until it is signalled.
+case "${1:-}" in
+  --version)
+    echo "scrcpy 5.1 (fake)"
+    exit 0
+    ;;
+  --help)
+    cat <<'EOF'
+Usage: scrcpy [options]
+    --stay-awake
+    --keep-active
+    --no-vd-destroy-content
+    --vd-name=name
+    --new-display[=[<width>x<height>][/<dpi>]]
+    --flex-display
+    --video-codec=name
+    --shortcut-mod=key
+    --window-title=text
+    --hwdec=mode
+EOF
+    exit 0
+    ;;
+esac
+
+echo "scrcpy $*" >> "${DEXBRIDGE_FAKE_LOG:-/dev/null}"
+echo "INFO: fake scrcpy session started"
+trap 'echo "INFO: fake scrcpy terminated"; exit 0' TERM INT
+while true; do sleep 0.2; done

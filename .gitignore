@@ -1,0 +1,15 @@
+.DS_Store
+
+# DexBridgeMac
+DexBridgeMac/.build/
+DexBridgeMac/build/
+DexBridgeMac/.swiftpm/
+
+# DexBridgeAndroid
+DexBridgeAndroid/.gradle/
+DexBridgeAndroid/.kotlin/
+DexBridgeAndroid/build/
+DexBridgeAndroid/app/build/
+DexBridgeAndroid/local.properties
+DexBridgeAndroid/.idea/
+*.iml
