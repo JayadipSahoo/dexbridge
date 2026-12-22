@@ -29,7 +29,7 @@
 	<key>NSHighResolutionCapable</key>
 	<true/>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>DexBridge uses your local Wi-Fi to discover and connect to your Samsung Galaxy S24.</string>
+	<string>DexBridge uses your local Wi-Fi to discover and connect to your Samsung phone.</string>
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_dexbridge._tcp</string>

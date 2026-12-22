@@ -118,7 +118,7 @@ enum BridgeProtocol {
     static let serviceType = "_dexbridge._tcp"
     static let port: UInt16 = 49152
     static let maxFrameBytes = 4096
-    static let defaultDeviceName = "Galaxy S24"
+    static let defaultDeviceName = "Samsung phone"
 
     static func parse(line: Data) -> Result<ConnectRequest, ValidationError> {
         guard let payload = try? JSONDecoder().decode(ConnectRequestPayload.self, from: line) else {

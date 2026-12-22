@@ -61,7 +61,7 @@ struct ModeCard: View {
     private var subtitle: String {
         if isActive, case .connecting = coordinator.state { return "Connecting…" }
         if isActive { return "Running" }
-        if coordinator.lastDevice == nil { return "Tap the S24 notification to pair" }
+        if coordinator.lastDevice == nil { return "Tap the DexBridge notification on your phone to connect" }
         switch mode {
         case .dex: return "Desktop on a virtual \(coordinator.preset.label) display"
         case .mirror: return "Phone screen with audio & input"

@@ -58,7 +58,8 @@ object BridgeClient {
     fun deviceName(context: Context): String =
         Settings.Global.getString(context.contentResolver, Settings.Global.DEVICE_NAME)
             ?.takeIf { it.isNotBlank() }
-            ?: Build.MODEL
+            // Samsung's Build.MODEL is a code like "SM-S921B", which isn't a useful display name.
+            ?: if (Build.MANUFACTURER.equals("samsung", ignoreCase = true)) "Samsung phone" else Build.MODEL
 
     /** Builds the connect request from current settings and sends it to [mac]. */
     suspend fun requestSession(context: Context, mac: DiscoveredMac, mode: BridgeMode): BridgeResult {

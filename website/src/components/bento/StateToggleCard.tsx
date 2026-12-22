@@ -121,7 +121,7 @@ export function StateToggleCard() {
   const displayLabel = DISPLAYS.find((d) => d.id === display)?.label ?? "";
   const rows: [string, string][] = connected
     ? [
-        ["phone", "Galaxy S24"],
+        ["phone", "Samsung phone"],
         ["mode", mode === "dex" ? `DeX Desktop · ${displayLabel}` : "Screen Mirror"],
         ["clipboard", clipboard ? "shared both ways" : "off"],
         ["screen share", hidden ? "hidden" : "visible"],

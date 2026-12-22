@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T16:58:20.239Z",
+  "generatedAt": "2026-12-22T18:21:17.772Z",
   "artifacts": {
     "mac": {
       "platform": "mac",
       "file": "DexBridge-macOS-arm64.zip",
       "url": "https://github.com/JayadipSahoo/dexbridge/releases/latest/download/DexBridge-macOS-arm64.zip",
       "version": "1.0.0",
-      "bytes": 276360,
-      "sha256": "403fe50f6472f1cf83119155451fab3c48f1a5ea3ba937b62b1000cf2a9b50f7",
+      "bytes": 276515,
+      "sha256": "a1690d7197e17467773b807241e819dc7c038a20537cfd4ce5613723620d779b",
       "minimumOS": "macOS 13 Ventura",
       "architecture": "Apple Silicon (arm64)",
-      "updatedAt": "2026-12-21T16:58:20.239Z"
+      "updatedAt": "2026-12-22T18:21:17.772Z"
     },
     "android": {
       "platform": "android",
@@ -18,10 +18,10 @@
       "url": "https://github.com/JayadipSahoo/dexbridge/releases/latest/download/DexBridge-Android.apk",
       "version": "1.0.0",
       "bytes": 30861318,
-      "sha256": "8906a73952ef101303acc31aa129f6e970ffa71cefdc7fd9b8151a3bab1fe1f1",
+      "sha256": "4fc8822369d4914e38e986ceef4c0bc6dd5a010df4d814315eac9d911b85228d",
       "minimumOS": "Android 10",
       "architecture": "Universal (arm64, x86_64)",
-      "updatedAt": "2026-12-21T16:58:20.239Z"
+      "updatedAt": "2026-12-22T18:21:17.772Z"
     }
   }
 }

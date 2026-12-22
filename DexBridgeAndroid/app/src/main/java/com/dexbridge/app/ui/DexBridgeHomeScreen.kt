@@ -188,7 +188,7 @@ private fun HeroConnectionCard(state: BridgeUiState) {
                     state.mac == null -> {
                         Text("Looking for your Mac…", style = MaterialTheme.typography.titleLarge)
                         Text(
-                            "Open DexBridge on your MacBook Pro",
+                            "Open DexBridge on your MacBook",
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -452,7 +452,7 @@ private fun OneUiTipBanner() {
             Icon(Icons.Filled.Info, contentDescription = null, tint = MaterialTheme.colorScheme.onPrimaryContainer)
             Spacer(Modifier.width(12.dp))
             Text(
-                "One UI 8 tip: if your S24 locks during DeX, unlock it to bring back the DeX taskbar and keyboard input.",
+                "One UI 8 tip: if your phone locks during DeX, unlock it to bring back the DeX taskbar and keyboard input.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onPrimaryContainer,
             )
@@ -488,7 +488,7 @@ private fun HomePreview() {
         DexBridgeHomeScreen(
             state = BridgeUiState(
                 wifiConnected = true,
-                mac = DiscoveredMac("Axa's MacBook Pro", "192.168.1.20", 49152, 0, latencyMs = 4),
+                mac = DiscoveredMac("Axa's MacBook", "192.168.1.20", 49152, 0, latencyMs = 4),
                 adbReachable = true,
             ),
             settings = BridgeSettings(),

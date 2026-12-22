@@ -71,7 +71,7 @@ struct StatusHeaderView: View {
     private var statusText: String {
         switch coordinator.state {
         case .idle: return "Starting…"
-        case .advertising: return "Waiting for Galaxy S24"
+        case .advertising: return "Waiting for \(coordinator.lastDevice?.name ?? "your phone")"
         case .connecting(let mode, let device): return "Connecting \(device.name) · \(mode.displayName)"
         case .connected(let mode, let device): return "\(device.name) · \(mode.displayName)"
         case .disconnecting: return "Disconnecting…"

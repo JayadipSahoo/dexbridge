@@ -13,7 +13,7 @@ export const siteConfig = {
     "Samsung DeX on Mac",
     "Android Mac integration",
     "mirror Samsung phone to Mac",
-    "Galaxy S24 Mac",
+    "Samsung Galaxy Mac",
     "iPhone Mirroring alternative for Android",
     "AirDrop alternative Android Mac",
     "transfer files Android to Mac",

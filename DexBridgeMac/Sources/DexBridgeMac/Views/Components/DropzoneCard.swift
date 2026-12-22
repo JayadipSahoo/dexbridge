@@ -53,7 +53,7 @@ struct DropzoneCard: View {
 
     private var prompt: String {
         if fileDrop.isBusy { return "Sending to /sdcard/Download…" }
-        if coordinator.lastDevice == nil { return "Drop files here once your S24 is paired" }
+        if coordinator.lastDevice == nil { return "Drop files here once your phone is connected" }
         return "Drop files to send to \(coordinator.lastDevice?.name ?? "phone")"
     }
 

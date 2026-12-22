@@ -72,7 +72,7 @@ export function DropSpotlightCard() {
         <AnimatePresence mode="wait" initial={false}>
           {state.kind === "idle" && (
             <motion.p key="idle" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="flex items-center gap-2 text-sm text-muted">
-              <Smartphone className="h-4 w-4" /> Galaxy S24 is ready
+              <Smartphone className="h-4 w-4" /> Your phone is ready
             </motion.p>
           )}
           {state.kind === "sending" && (
@@ -91,7 +91,7 @@ export function DropSpotlightCard() {
           {state.kind === "done" && (
             <motion.div key={`done-${state.name}`} initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}>
               <p className="flex items-center gap-1.5 text-sm text-cyan">
-                <CheckCircle2 className="h-4 w-4" /> Saved on Galaxy S24
+                <CheckCircle2 className="h-4 w-4" /> Saved on your phone
               </p>
               <p className="mt-1 truncate text-sm text-ink">{state.name}</p>
               <p className="text-xs text-muted">{formatSize(state.size)} · Downloads</p>

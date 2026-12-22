@@ -106,7 +106,7 @@ enum ScrcpyError: LocalizedError {
         case .scrcpyMissing: return "scrcpy not found (brew install scrcpy)"
         case .dexUnsupported(let version): return "scrcpy \(version) has no virtual display support; upgrade to v5.1+"
         case .adbConnectFailed(let detail): return "adb connect failed: \(detail)"
-        case .deviceUnauthorized: return "Phone hasn't authorized this Mac. Accept the debugging prompt on the S24."
+        case .deviceUnauthorized: return "Phone hasn't authorized this Mac. Accept the debugging prompt on your phone."
         case .launchFailed(let detail): return "Could not start scrcpy: \(detail)"
         }
     }
