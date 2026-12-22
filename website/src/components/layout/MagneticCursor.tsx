@@ -58,11 +58,11 @@ export function MagneticCursor() {
       let tr = 18;
       if (target) {
         const rect = target.getBoundingClientRect();
-        // Pull towards the element centre but keep some of the pointer offset (magnetic, not locked).
-        tx = rect.left + rect.width / 2 + (pos.x - (rect.left + rect.width / 2)) * 0.15;
-        ty = rect.top + rect.height / 2 + (pos.y - (rect.top + rect.height / 2)) * 0.15;
-        tw = Math.min(rect.width + 14, 320);
-        th = Math.min(rect.height + 14, 120);
+        // Wrap the element exactly; the magnetic lean comes from MagneticButton moving the element itself.
+        tx = rect.left + rect.width / 2;
+        ty = rect.top + rect.height / 2;
+        tw = rect.width + 12;
+        th = rect.height + 12;
         tr = Math.min(parseFloat(getComputedStyle(target).borderRadius) || 12, th / 2) + 6;
       }
       const ease = target ? 0.22 : 0.16;
