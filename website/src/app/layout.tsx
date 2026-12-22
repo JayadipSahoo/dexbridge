@@ -22,6 +22,7 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
+  verification: { google: "ji-R2T1BhO2ESYf72p4gE7NQl6XebI-1Kr2Q3eZxHPI" },
   title: {
     default: `${siteConfig.name}: ${siteConfig.tagline}`,
     template: `%s · ${siteConfig.name}`,
